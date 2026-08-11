@@ -13,13 +13,13 @@
 %bcond unit_tests_install	0
 
 Name:		belle-sip
-Version:	5.4.106
+Version:	5.4.124
 Release:	1
 Summary:	Linphone sip stack
 Group:		Communications
 License:	GPLv3
 URL:		https://www.linphone.org
-Source0:	https://gitlab.linphone.org/BC/public/%{name}/-/archive/%{version}/%{name}-%{version}.tar.bz2
+Source0:	https://github.com/BelledonneCommunications/%{name}/archive/refs/tags/%{version}.tar.gz#/%{name}-%{version}.tar.gz
 # NOTE antlr-3.4-complete.jar is included into the source (src/antlr3c/antlr-3.4-complete.jar)
 # https://github.com/antlr/website-antlr3/blob/gh-pages/download/antlr-3.4-complete.jar?raw=true
 #Source1:	antlr-3.4-complete.jar
